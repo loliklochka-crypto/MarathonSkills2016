@@ -1,0 +1,65 @@
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\MARATHON SKILLS 2016.exe.config
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\MARATHON SKILLS 2016.exe
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\MARATHON SKILLS 2016.pdb
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\EntityFramework.dll
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\EntityFramework.xml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.csproj.AssemblyReference.cache
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\EditProfileWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\LoginWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MainWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MarathonRegistrationWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MySponsorWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RegisterRunnerWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RegistrationConfirmationWin.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RunnerCheckWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\EditProfileWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\LoginWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MainWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MarathonRegistrationWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MySponsorWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RegisterRunnerWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RegistrationConfirmationWin.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RunnerCheckWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RunnerMenuWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\App.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016_Content.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016_MarkupCompile.cache
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016_MarkupCompile.lref
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\RunnerMenuWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.g.resources
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON_SKILLS_2016.Properties.Resources.resources
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.csproj.GenerateResource.cache
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.csproj.CoreCompileInputs.cache
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON.EB3CB73F.Up2Date
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.exe
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MARATHON SKILLS 2016.pdb
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MyResultsWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MyResultsWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\SponsorRunnerWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\SponsorRunnerWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\AboutMarathonWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\AboutMarathonWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\BMIWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\BMIWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\HowLongWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\HowLongWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\BmrWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\CharityListWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MarathonInfoWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\BmrWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\CharityListWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\MarathonInfoWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\InteractiveMapWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\App.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\InteractiveMapWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\CoordinatorMenuWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\CoordinatorMenuWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\ManageRunnersWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\ManageRunnersWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\ImportVolunteersWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\VolunteersManagementWindow.g.cs
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\ImportVolunteersWindow.baml
+C:\Users\Kriminal4ik\source\repos\MARATHON SKILLS 2016\MARATHON SKILLS 2016\obj\Debug\VolunteersManagementWindow.baml

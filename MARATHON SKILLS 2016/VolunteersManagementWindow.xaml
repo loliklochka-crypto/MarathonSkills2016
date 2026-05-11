@@ -1,0 +1,43 @@
+﻿<Window x:Class="MARATHON_SKILLS_2016.VolunteersManagementWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MARATHON_SKILLS_2016"
+        mc:Ignorable="d"
+        Title="VolunteersManagementWindow" Height="450" Width="800">
+    <Grid>
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0">
+                <Button Content="Назад" HorizontalAlignment="Left" Width="80" Click="Back_Click"/>
+                <TextBlock Text="Управление волонтерами" FontSize="26" HorizontalAlignment="Center" Margin="0,10"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Загрузить волонтеров" Width="180" Height="30" Click="Import_Click" Background="LightSkyBlue"/>
+                <TextBlock Text="Сортировка:" VerticalAlignment="Center" Margin="20,0,10,0"/>
+                <ComboBox x:Name="cbSort" Width="150" SelectionChanged="cbSort_SelectionChanged">
+                    <ComboBoxItem Content="Имя"/>
+                    <ComboBoxItem Content="Фамилия"/>
+                    <ComboBoxItem Content="Страна"/>
+                    <ComboBoxItem Content="Пол"/>
+                </ComboBox>
+            </StackPanel>
+
+            <DataGrid Grid.Row="2" x:Name="dgVolunteers" AutoGenerateColumns="False" IsReadOnly="True" Margin="10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}" Width="*"/>
+                    <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}" Width="*"/>
+                    <DataGridTextColumn Header="Страна" Binding="{Binding CountryCode}" Width="*"/>
+                    <DataGridTextColumn Header="Пол" Binding="{Binding Gender}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+    </Grid>
+</Window>

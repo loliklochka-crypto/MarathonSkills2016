@@ -1,0 +1,24 @@
+﻿<Window x:Class="MARATHON_SKILLS_2016.BMIWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BMI Калькулятор" Height="450" Width="700" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="BMI Калькулятор" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Рост (см):"/>
+                    <TextBox x:Name="txtHeight" Width="100" Margin="0,5"/>
+                    <TextBlock Text="Вес (кг):"/>
+                    <TextBox x:Name="txtWeight" Width="100" Margin="0,5"/>
+                    <Button Content="Рассчитать" Click="Calculate_Click" Margin="0,10"/>
+                    <Button Content="Отмена" Click="Cancel_Click"/>
+                </StackPanel>
+                <StackPanel Margin="50,10">
+                    <TextBlock x:Name="lblBMIValue" Text="0.0" FontSize="48" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    <TextBlock x:Name="lblBMICategory" Text="Категория" FontSize="18" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

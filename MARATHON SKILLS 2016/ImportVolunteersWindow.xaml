@@ -1,0 +1,21 @@
+﻿<Window x:Class="MARATHON_SKILLS_2016.ImportVolunteersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MARATHON_SKILLS_2016"
+        mc:Ignorable="d"
+        Title="ImportVolunteersWindow" Height="450" Width="800">
+    <Grid>
+        <Grid Margin="20">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="Загрузка волонтеров" FontSize="26" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBox x:Name="txtFilePath" Width="300" IsReadOnly="True" Margin="0,0,10,0"/>
+                    <Button Content="Просмотр..." Width="100" Click="Browse_Click"/>
+                </StackPanel>
+                <Button Content="Загрузить" Width="150" Height="40" Margin="0,20" HorizontalAlignment="Center" Click="Import_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

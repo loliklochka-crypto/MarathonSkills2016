@@ -1,0 +1,37 @@
+﻿<Window x:Class="MARATHON_SKILLS_2016.AboutMarathonWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Подробная информация" Height="650" Width="700" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="#FF404040">
+            <Button Content="Назад" HorizontalAlignment="Left" Margin="10" Width="80" Click="Back_Click"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="1">
+            <StackPanel Margin="20">
+                <TextBlock Text="Подробная информация" FontSize="26" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <UniformGrid Columns="2">
+                    <Button Content="Marathon Skills 2016" Margin="10" Height="70" FontSize="16" Click="MarathonInfo_Click"/>
+                    <Button Content="Насколько долгий марафон" Margin="10" Height="70" FontSize="16" Click="HowLong_Click"/>
+                    <Button Content="Предыдущие результаты" Margin="10" Height="70" FontSize="16" Click="PastResults_Click"/>
+                    <Button Content="Список организаций" Margin="10" Height="70" FontSize="16" Click="Charity_Click"/>
+                    <Button Content="BMI калькулятор" Margin="10" Height="70" FontSize="16" Click="Bmi_Click"/>
+                    <Button Content="BMR калькулятор" Margin="10" Height="70" FontSize="16" Click="Bmr_Click"/>
+
+                    <Button Content="Интерактивная карта" Margin="10" Height="70" FontSize="16" Click="Map_Click"/>
+                </UniformGrid>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Background="#FF404040">
+            <TextBlock x:Name="lblTimer" Text="Таймер..." Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+    </Grid>
+</Window>
