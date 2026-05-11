@@ -24,7 +24,7 @@ namespace MARATHON_SKILLS_2016
                 lblTimer.Text = $"{t.Days} дней {t.Hours} часов и {t.Minutes} минут до старта марафона!";
         }
 
-        // ПРОВЕРЬ ЭТО ИМЯ
+        
         private void RunnerButton_Click(object sender, RoutedEventArgs e)
         {
             RunnerCheckWindow checkWin = new RunnerCheckWindow();
@@ -32,7 +32,7 @@ namespace MARATHON_SKILLS_2016
             this.Close();
         }
 
-        // ПРОВЕРЬ ЭТО ИМЯ (если есть в XAML)
+        
         private void Button_Click(object sender, RoutedEventArgs e)
         {
         }
@@ -73,7 +73,7 @@ namespace MARATHON_SKILLS_2016
         {
             AboutMarathonWindow infoWin = new AboutMarathonWindow();
             infoWin.Show();
-            // this.Close(); // Раскомментируй, если хочешь, чтобы главное меню закрывалось
+            
         }
 
         private void TestCoord_Click(object sender, RoutedEventArgs e)
@@ -86,7 +86,7 @@ namespace MARATHON_SKILLS_2016
 
         private void Login_Click(object sender, RoutedEventArgs e)
         {
-            // Это окно должно быть создано в проекте (LoginWindow.xaml)
+            
             LoginWindow loginWin = new LoginWindow();
             loginWin.Show();
             this.Close();

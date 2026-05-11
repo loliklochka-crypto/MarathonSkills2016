@@ -6,7 +6,7 @@ namespace MARATHON_SKILLS_2016
 {
     public partial class CharityListWindow : Window
     {
-        // Используем имя из твоего App.config
+        
         MarafonSkillsEntities db = new MarafonSkillsEntities();
 
         public CharityListWindow()

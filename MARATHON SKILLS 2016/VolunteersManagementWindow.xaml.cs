@@ -15,7 +15,7 @@ using System.Windows.Shapes;
 namespace MARATHON_SKILLS_2016
 {
     /// <summary>
-    /// Логика взаимодействия для VolunteersManagementWindow.xaml
+    /// 
     /// </summary>
     public partial class VolunteersManagementWindow : Window
     {

@@ -17,7 +17,7 @@ namespace MARATHON_SKILLS_2016
 
         private void LoadRunners()
         {
-            // Мы просто берем список регистраций и вручную склеиваем данные
+            // список регистраций и вручную склеиваем данные
             var runners = db.Registration.ToList().Select(r => new
             {
                 r.RegistrationId,

@@ -26,7 +26,7 @@ namespace MARATHON_SKILLS_2016
             try
             {
                 string email = tbEmail.Text;
-                string pass = pbPassword.Password; // Используем имя из твоего XAML
+                string pass = pbPassword.Password; 
 
                 // 2. Поиск пользователя
                 var user = db.User.FirstOrDefault(u => u.Email == email && u.Password == pass);

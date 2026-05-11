@@ -27,11 +27,11 @@ namespace MARATHON_SKILLS_2016
             {
                 var lines = File.ReadAllLines(txtFilePath.Text);
                 using (var db = new MarafonSkillsEntities())
-                { // Проверь имя своего Entities!
+                { 
                     foreach (var line in lines.Skip(1))
                     {
                         var d = line.Split(',');
-                        // Порядок в CSV: Id, FirstName, LastName, CountryCode, Gender
+                        
                         db.Volunteer.Add(new Volunteer
                         {
                             FirstName = d[1].Trim(),

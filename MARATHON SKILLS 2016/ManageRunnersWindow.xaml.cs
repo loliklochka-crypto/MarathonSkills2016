@@ -21,7 +21,7 @@ namespace MARATHON_SKILLS_2016
         {
             try
             {
-                // ЗАМЕНИ MarathonSkillsEntities на имя своей модели из EDMX!
+               
                 using (var db = new MarafonSkillsEntities())
                 {
                     var runners = (from reg in db.Registration
@@ -47,7 +47,7 @@ namespace MARATHON_SKILLS_2016
             }
         }
 
-        // Кнопка ОБНОВИТЬ (если ты добавил её в XAML)
+        // Кнопка ОБНОВИТЬ 
         private void Refresh_Click(object sender, RoutedEventArgs e)
         {
             LoadData();
@@ -67,7 +67,7 @@ namespace MARATHON_SKILLS_2016
             {
                 try
                 {
-                    // Используем UTF-8 с BOM, чтобы Excel понимал кириллицу
+                   
                     using (StreamWriter sw = new StreamWriter(sfd.FileName, false, Encoding.UTF8))
                     {
                         sw.WriteLine("Имя;Фамилия;Email;Статус;Пол;Страна");
@@ -93,11 +93,11 @@ namespace MARATHON_SKILLS_2016
             StringBuilder sb = new StringBuilder();
             foreach (RunnerView r in dgRunners.ItemsSource)
             {
-                // Формат по заданию: "Фамилия Имя" <email>;
+                // Формат : "Фамилия Имя" <email>;
                 sb.Append($"\"{r.LastName} {r.FirstName}\" <{r.Email}>; ");
             }
 
-            // Выводим список в окно сообщения для копирования
+            //  список в окно сообщения для копирования
             if (sb.Length > 0)
                 MessageBox.Show(sb.ToString(), "Список E-mail");
             else

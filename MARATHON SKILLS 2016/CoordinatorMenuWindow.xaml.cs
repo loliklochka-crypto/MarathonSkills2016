@@ -15,7 +15,7 @@ using System.Windows.Shapes;
 namespace MARATHON_SKILLS_2016
 {
     /// <summary>
-    /// Логика взаимодействия для CoordinatorMenuWindow.xaml
+    /// 
     /// </summary>
     public partial class CoordinatorMenuWindow : Window
     {
@@ -40,7 +40,7 @@ namespace MARATHON_SKILLS_2016
 
         private void Sponsors_Click(object sender, RoutedEventArgs e)
         {
-            // Теперь эта кнопка открывает отчет
+            //  эта кнопка открывает отчет
             MySponsorWindow sponsorshipWin = new MySponsorWindow();
             sponsorshipWin.Show();
             this.Close();

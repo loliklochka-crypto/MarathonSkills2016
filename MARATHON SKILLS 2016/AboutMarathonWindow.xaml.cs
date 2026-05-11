@@ -33,8 +33,7 @@ namespace MARATHON_SKILLS_2016
         // Заглушки для остальных кнопок, чтобы проект запустился
         private void MarathonInfo_Click(object sender, RoutedEventArgs e)
         {
-            // Если ты еще не создал это окно, можно временно оставить MessageBox
-            // new MarathonInfoWindow().Show(); 
+            
             MessageBox.Show("Marathon Skills 2016: Событие пройдет в Сан-Паулу, Бразилия. Дистанции: 42км, 21км и 5км.", "О марафоне");
         }
 
@@ -69,7 +68,7 @@ namespace MARATHON_SKILLS_2016
         }
         private void Bmi_Click(object sender, RoutedEventArgs e)
         {
-            // Открываем окно BMI, которое мы делали ранее
+            // Открываем окно BMI
             BMIWindow bmiWin = new BMIWindow();
             bmiWin.Show();
         }
@@ -77,14 +76,13 @@ namespace MARATHON_SKILLS_2016
         private void Map_Click(object sender, RoutedEventArgs e)
         {
             // 1. Создаем объект окна интерактивной карты
-            // Убедитесь, что ваше окно карты называется именно InteractiveMapWindow
+            
             InteractiveMapWindow mapWin = new InteractiveMapWindow();
 
             // 2. Открываем его
             mapWin.Show();
 
-            // Эту строку можно добавить, если вы хотите закрыть текущее окно выбора
-            // this.Close(); 
+           
         }
     }
 }

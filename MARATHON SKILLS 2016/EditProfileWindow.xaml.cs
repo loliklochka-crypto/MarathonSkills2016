@@ -15,7 +15,7 @@ using System.Windows.Shapes;
 namespace MARATHON_SKILLS_2016
 {
     /// <summary>
-    /// Логика взаимодействия для EditProfileWindow.xaml
+    /// 
     /// </summary>
     public partial class EditProfileWindow : Window
     {
@@ -69,7 +69,7 @@ namespace MARATHON_SKILLS_2016
 
                 if (user != null && runner != null)
                 {
-                    // 2. Валидация паролей (если решили сменить)
+                    // 2. Валидация паролей 
                     if (!string.IsNullOrWhiteSpace(pbPassword.Password))
                     {
                         if (pbPassword.Password != pbConfirmPassword.Password)
